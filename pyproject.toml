@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "marketplace-kb"
+version = "0.1.0"
+description = "Marketplace knowledge-base handoff workflow"
+requires-python = ">=3.10"
+dependencies = ["openai"]
+
+[tool.setuptools]
+py-modules = ["marketplace_kb"]
+package-dir = {"" = "src"}
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
